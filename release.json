@@ -1,0 +1,13 @@
+{
+  "name": "ChemLink",
+  "version": "1.0",
+  "bundle": "Chem Link.app",
+  "executable": "ChemLink",
+  "bundle_id": "local.chemlink.app",
+  "swift": [
+    "ChemLink.swift",
+    "Voice.swift"
+  ],
+  "g3a": "CHEMLINK.g3a",
+  "support": "ChemLink"
+}

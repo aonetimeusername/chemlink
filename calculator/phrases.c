@@ -1,0 +1,216 @@
+#include "phrases.h"
+#include <stddef.h>
+
+const phrase_t phrases[]={
+ {"Define the term electrolysis","Define the term electrolysis ","electrolysis define definition meaning",0},
+ {"What is meant by the term electrolyte?","What is meant by the term electrolyte? ","electrolyte define definition meaning",0},
+ {"State what is meant by an electrolyte","State what is meant by an electrolyte ","electrolyte define definition meaning",0},
+ {"Explain why solid sodium chloride does not conduct electricity","Explain why solid sodium chloride does not conduct electricity ","conduct solid ions move ionic sodium chloride",0},
+ {"Explain why the ionic compound must be molten or dissolved","Explain why the ionic compound must be molten or dissolved ","molten dissolved ions move conduct",0},
+ {"Explain why an inert electrode is used","Explain why an inert electrode is used ","inert electrode graphite platinum",0},
+ {"Name a suitable material for the inert electrodes","Name a suitable material for the inert electrodes ","inert electrode graphite platinum carbon",0},
+ {"Identify the anode and the cathode","Identify the anode and the cathode ","anode cathode electrode positive negative identify",0},
+ {"Which electrode is the cathode?","Which electrode is the cathode? ","cathode negative electrode which",0},
+ {"Which electrode is the anode?","Which electrode is the anode? ","anode positive electrode which",0},
+ {"State the direction of electron flow in the external circuit","State the direction of electron flow in the external circuit ","electron flow direction wire circuit",0},
+ {"Explain how electricity is conducted in the electrolyte","Explain how electricity is conducted in the electrolyte ","conduct ions move electrolyte charge",0},
+ {"Describe the movement of ions during electrolysis","Describe the movement of ions during electrolysis ","ions move migrate cathode anode",0},
+ {"The electrolysis of","The electrolysis of ","electrolysis of",0},
+ {"Electrolysis of molten","Electrolysis of molten ","electrolysis molten melted",0},
+ {"Electrolysis of aqueous","Electrolysis of aqueous ","electrolysis aqueous solution",0},
+ {"Electrolysis of concentrated aqueous sodium chloride","Electrolysis of concentrated aqueous sodium chloride (brine) ","electrolysis brine concentrated sodium chloride NaCl",0},
+ {"Electrolysis of dilute aqueous sodium chloride","Electrolysis of dilute aqueous sodium chloride ","electrolysis dilute sodium chloride NaCl",0},
+ {"Electrolysis of aqueous copper(II) sulfate using graphite electrodes","Electrolysis of aqueous copper(II) sulfate using graphite electrodes ","electrolysis copper sulfate CuSO4 graphite inert",0},
+ {"Electrolysis of aqueous copper(II) sulfate using copper electrodes","Electrolysis of aqueous copper(II) sulfate using copper electrodes ","electrolysis copper sulfate CuSO4 copper electrodes",0},
+ {"Electrolysis of molten lead(II) bromide","Electrolysis of molten lead(II) bromide ","electrolysis lead bromide PbBr2 molten",0},
+ {"Electrolysis of dilute sulfuric acid","Electrolysis of dilute sulfuric acid ","electrolysis sulfuric acid H2SO4 dilute",0},
+ {"Electrolysis of concentrated hydrochloric acid","Electrolysis of concentrated hydrochloric acid ","electrolysis hydrochloric acid HCl",0},
+ {"Electrolysis of molten aluminium oxide","Electrolysis of molten aluminium oxide ","electrolysis aluminium oxide Al2O3 molten",0},
+ {"using inert electrodes"," using inert electrodes","inert graphite platinum electrodes",0},
+ {"using graphite electrodes"," using graphite electrodes","inert graphite carbon electrodes",0},
+ {"using platinum electrodes"," using platinum electrodes","inert platinum electrodes",0},
+ {"using copper electrodes"," using copper electrodes","copper active electrodes",0},
+ {"Name the product at the cathode","Name the product at the cathode ","product cathode name negative",0},
+ {"Name the product at the anode","Name the product at the anode ","product anode name positive",0},
+ {"Name the products formed at each electrode","Name the products formed at each electrode ","product products electrode each cathode anode",0},
+ {"Predict the products of the electrolysis of","Predict the products of the electrolysis of ","product products predict electrolysis",0},
+ {"Identify the product formed at the negative electrode","Identify the product formed at the negative electrode ","product cathode negative electrode",0},
+ {"Identify the product formed at the positive electrode","Identify the product formed at the positive electrode ","product anode positive electrode",0},
+ {"Explain why hydrogen is produced at the cathode instead of","Explain why hydrogen is produced at the cathode instead of ","hydrogen cathode instead reactive discharge",0},
+ {"Explain why oxygen is produced at the anode instead of","Explain why oxygen is produced at the anode instead of ","oxygen anode instead discharge sulfate",0},
+ {"Explain why chlorine is produced at the anode","Explain why chlorine is produced at the anode ","chlorine anode concentrated halide discharge",0},
+ {"Explain why copper is deposited at the cathode","Explain why copper is deposited at the cathode ","copper cathode deposited discharge reactive",0},
+ {"Name the substance left in solution at the end","Name the substance left in solution at the end ","left remaining solution end electrolyte",0},
+ {"Explain why the solution becomes acidic","Explain why the solution becomes acidic ","acidic H+ solution becomes",0},
+ {"Explain why the solution becomes alkaline","Explain why the solution becomes alkaline ","alkaline OH- hydroxide solution becomes",0},
+ {"Explain why the blue colour of the solution fades","Explain why the blue colour of the solution fades ","blue colour fades copper ions Cu2+",0},
+ {"Explain why the blue colour of the solution does not change","Explain why the blue colour of the solution does not change ","blue colour copper electrodes unchanged",0},
+ {"Suggest why the mass of the anode decreases","Suggest why the mass of the anode decreases ","anode mass decrease dissolve copper",0},
+ {"Suggest why the mass of the cathode increases","Suggest why the mass of the cathode increases ","cathode mass increase deposit",0},
+ {"Compare the volumes of gas produced at each electrode","Compare the volumes of gas produced at each electrode ","volume gas ratio electrodes compare",0},
+ {"Explain why the volume of oxygen is less than expected","Explain why the volume of oxygen is less than expected ","oxygen volume less dissolves expected",0},
+ {"List all the ions present in the solution","List all the ions present in the solution ","ions present list solution water H+ OH-",0},
+ {"Name the ions present in","Name the ions present in ","ions present name",0},
+ {"Write the half-equation for the reaction at the cathode","Write the half-equation for the reaction at the cathode ","half equation cathode reaction write ionic",0},
+ {"Write the half-equation for the reaction at the anode","Write the half-equation for the reaction at the anode ","half equation anode reaction write ionic",0},
+ {"Write half-equations for the reactions at each electrode","Write half-equations for the reactions at each electrode ","half equation equations each electrode",0},
+ {"Write an ionic half-equation for","Write an ionic half-equation for ","half equation ionic write",0},
+ {"Include state symbols"," Include state symbols.","state symbols include",0},
+ {"Complete the half-equation","Complete the half-equation ","half equation complete balance",0},
+ {"Balance the half-equation","Balance the half-equation ","half equation balance electrons",0},
+ {"Cu2+ + 2e- -> Cu","Cu2+ + 2e- -> Cu","half copper cathode Cu2+",0},
+ {"2Cl- -> Cl2 + 2e-","2Cl- -> Cl2 + 2e-","half chloride chlorine anode Cl-",0},
+ {"2H+ + 2e- -> H2","2H+ + 2e- -> H2","half hydrogen cathode H+",0},
+ {"4OH- -> O2 + 2H2O + 4e-","4OH- -> O2 + 2H2O + 4e-","half oxygen hydroxide anode OH-",0},
+ {"Al3+ + 3e- -> Al","Al3+ + 3e- -> Al","half aluminium cathode Al3+",0},
+ {"2O2- -> O2 + 4e-","2O2- -> O2 + 4e-","half oxide oxygen anode O2-",0},
+ {"Cu -> Cu2+ + 2e-","Cu -> Cu2+ + 2e-","half copper anode dissolves",0},
+ {"Pb2+ + 2e- -> Pb","Pb2+ + 2e- -> Pb","half lead cathode Pb2+",0},
+ {"2Br- -> Br2 + 2e-","2Br- -> Br2 + 2e-","half bromide bromine anode Br-",0},
+ {"Is this reaction oxidation or reduction?","Is this reaction oxidation or reduction? ","oxidation reduction which half equation",0},
+ {"Explain whether the reaction at the cathode is oxidation or reduction","Explain whether the reaction at the cathode is oxidation or reduction ","cathode reduction oxidation explain",0},
+ {"Explain whether the reaction at the anode is oxidation or reduction","Explain whether the reaction at the anode is oxidation or reduction ","anode oxidation reduction explain",0},
+ {"Describe what you would observe at the cathode","Describe what you would observe at the cathode ","observe observation cathode see",0},
+ {"Describe what you would observe at the anode","Describe what you would observe at the anode ","observe observation anode see",0},
+ {"State two observations","State two observations ","observe observation two see",0},
+ {"Describe a test for the gas produced at the anode","Describe a test for the gas produced at the anode ","test gas anode",0},
+ {"Describe a test for the gas produced at the cathode","Describe a test for the gas produced at the cathode ","test gas cathode",0},
+ {"Describe a test for chlorine","Describe a test for chlorine ","test chlorine litmus bleach",0},
+ {"Describe a test for hydrogen","Describe a test for hydrogen ","test hydrogen squeaky pop splint",0},
+ {"Describe a test for oxygen","Describe a test for oxygen ","test oxygen glowing splint relight",0},
+ {"Give the result of the test","Give the result of the test ","test result positive",0},
+ {"Describe how to electroplate","Describe how to electroplate ","electroplate plating plate describe",0},
+ {"Describe how a metal object can be electroplated with","Describe how a metal object can be electroplated with ","electroplate plating object",0},
+ {"Which electrode should the object to be plated be?","Which electrode should the object to be plated be? ","electroplate cathode object",0},
+ {"Suggest a suitable electrolyte for electroplating with","Suggest a suitable electrolyte for electroplating with ","electroplate electrolyte suitable",0},
+ {"Give two reasons why metals are electroplated","Give two reasons why metals are electroplated ","electroplate reasons corrosion appearance",0},
+ {"Describe how impure copper is purified by electrolysis","Describe how impure copper is purified by electrolysis ","purify purification copper refining impure",0},
+ {"Explain what happens to the impurities in the anode","Explain what happens to the impurities in the anode ","impurities anode sludge purification",0},
+ {"Describe the extraction of aluminium by electrolysis","Describe the extraction of aluminium by electrolysis ","aluminium extraction bauxite cryolite",0},
+ {"Explain why aluminium oxide is dissolved in molten cryolite","Explain why aluminium oxide is dissolved in molten cryolite ","cryolite aluminium oxide dissolved lower temperature",0},
+ {"Explain why the carbon anodes must be replaced regularly","Explain why the carbon anodes must be replaced regularly ","carbon anodes replaced aluminium carbon dioxide",0},
+ {"Explain why aluminium is extracted by electrolysis and not by reduction with carbon","Explain why aluminium is extracted by electrolysis and not by reduction with carbon ","aluminium carbon reactive extraction",0},
+ {"Explain why the extraction of aluminium is expensive","Explain why the extraction of aluminium is expensive ","aluminium expensive energy electricity cost",0},
+ {"Describe the electrolysis of brine","Describe the electrolysis of brine ","brine sodium chloride chlorine hydrogen sodium hydroxide",0},
+ {"Name the three products of the electrolysis of brine","Name the three products of the electrolysis of brine ","brine products chlorine hydrogen sodium hydroxide",0},
+ {"Give one use of each product","Give one use of each product ","uses product chlorine hydroxide hydrogen",0},
+ {"Describe how a hydrogen-oxygen fuel cell produces electricity","Describe how a hydrogen-oxygen fuel cell produces electricity ","fuel cell hydrogen oxygen",0},
+ {"Give one advantage and one disadvantage of fuel cells","Give one advantage and one disadvantage of fuel cells ","fuel cell advantage disadvantage",0},
+ {"Calculate the charge passed","Calculate the charge passed ","charge Q=It calculate coulombs",0},
+ {"Calculate the number of moles of electrons","Calculate the number of moles of electrons ","moles electrons Faraday calculate",0},
+ {"Calculate the mass of","Calculate the mass of ","mass calculate deposited",0},
+ {"Calculate the mass of copper deposited at the cathode","Calculate the mass of copper deposited at the cathode ","mass copper deposited cathode calculate",0},
+ {"Calculate the volume of gas produced at room temperature and pressure","Calculate the volume of gas produced at room temperature and pressure ","volume gas RTP 24 calculate",0},
+ {"Calculate the time needed to deposit","Calculate the time needed to deposit ","time deposit calculate current",0},
+ {"Calculate the current needed","Calculate the current needed ","current calculate amps",0},
+ {"A current of ... A was passed for ... minutes","A current of  A was passed for  minutes. ","current time minutes amps passed",28},
+ {"A current of ... A was passed for ... hours","A current of  A was passed for  hours. ","current time hours amps passed",26},
+ {"A current of ... A was passed for ... seconds","A current of  A was passed for  seconds. ","current time seconds amps passed",28},
+ {"(F = 96500 C/mol)"," (F = 96500 C/mol)","faraday constant 96500",0},
+ {"(1 mol of gas occupies 24 dm3 at RTP)"," (1 mol of gas occupies 24 dm3 at RTP)","molar volume 24 RTP gas",0},
+ {"Give your answer to 3 significant figures"," Give your answer to 3 significant figures.","3sf significant figures round",0},
+ {"Give your answer to 2 decimal places"," Give your answer to 2 decimal places.","2dp decimal places round",0},
+ {"(Ar: Cu = 63.5)"," (Ar: Cu = 63.5)","relative atomic mass copper Ar",0},
+ {"(Ar: Al = 27)"," (Ar: Al = 27)","relative atomic mass aluminium Ar",0},
+ {"(Ar: Ag = 108)"," (Ar: Ag = 108)","relative atomic mass silver Ar",0},
+ {"Show your working"," Show your working.","working steps method",0},
+ {"Define oxidation in terms of electrons","Define oxidation in terms of electrons ","oxidation define electrons loss OIL RIG",0},
+ {"Define reduction in terms of electrons","Define reduction in terms of electrons ","reduction define electrons gain OIL RIG",0},
+ {"Define oxidation in terms of oxygen","Define oxidation in terms of oxygen ","oxidation define oxygen gain",0},
+ {"Define oxidation in terms of oxidation number","Define oxidation in terms of oxidation number ","oxidation define oxidation number increase",0},
+ {"What is meant by a redox reaction?","What is meant by a redox reaction? ","redox define definition meaning",0},
+ {"Explain why this is a redox reaction","Explain why this is a redox reaction ","redox explain why reaction",0},
+ {"Explain, in terms of electrons, why this is a redox reaction","Explain, in terms of electrons, why this is a redox reaction ","redox electrons explain",0},
+ {"Identify the species that is oxidised","Identify the species that is oxidised ","oxidised species identify",0},
+ {"Identify the species that is reduced","Identify the species that is reduced ","reduced species identify",0},
+ {"Identify the oxidising agent","Identify the oxidising agent ","oxidising agent oxidant identify",0},
+ {"Identify the reducing agent","Identify the reducing agent ","reducing agent reductant identify",0},
+ {"Which substance is oxidised and which is reduced?","Which substance is oxidised and which is reduced? ","oxidised reduced which substance",0},
+ {"Explain which element has been oxidised","Explain which element has been oxidised ","oxidised element explain",0},
+ {"Explain which element has been reduced","Explain which element has been reduced ","reduced element explain",0},
+ {"Explain your answer in terms of oxidation numbers","Explain your answer in terms of oxidation numbers ","oxidation numbers explain answer",0},
+ {"Explain your answer in terms of electron transfer","Explain your answer in terms of electron transfer ","electron transfer explain answer",0},
+ {"Write two half-equations for this reaction","Write two half-equations for this reaction ","half equations two reaction redox",0},
+ {"Combine the half-equations to give the overall equation","Combine the half-equations to give the overall equation ","combine half equations overall",0},
+ {"State the change in oxidation number of","State the change in oxidation number of ","change oxidation number state",0},
+ {"Deduce the oxidation number of","Deduce the oxidation number of ","oxidation number deduce state ox",0},
+ {"State the oxidation number of","State the oxidation number of ","oxidation number state ox",0},
+ {"Work out the oxidation state of","Work out the oxidation state of ","oxidation state work out ox",0},
+ {"What is the oxidation number of ... in ...?","What is the oxidation number of  in ? ","oxidation number ox in",6},
+ {"Use oxidation numbers to explain","Use oxidation numbers to explain ","oxidation numbers explain use",0},
+ {"Give the name of the compound using Roman numerals","Give the name of the compound using Roman numerals ","roman numerals name compound",0},
+ {"MnO4-","MnO4- ","permanganate manganate ion",0},
+ {"Cr2O7 2-","Cr2O7 2- ","dichromate ion",0},
+ {"SO4 2-","SO4 2- ","sulfate ion",0},
+ {"NO3-","NO3- ","nitrate ion",0},
+ {"Write a balanced equation for","Write a balanced equation for ","balanced equation write",0},
+ {"Write a balanced symbol equation for the reaction","Write a balanced symbol equation for the reaction ","balanced symbol equation write",0},
+ {"Write the ionic equation for the reaction","Write the ionic equation for the reaction ","ionic equation write",0},
+ {"Identify the spectator ions","Identify the spectator ions ","spectator ions identify",0},
+ {"Balance the following redox equation","Balance the following redox equation ","balance redox equation",0},
+ {"Balance the equation using half-equations","Balance the equation using half-equations ","balance half equations",0},
+ {"in acidic solution"," in acidic solution","acidic acid conditions H+",0},
+ {"in alkaline solution"," in alkaline solution","alkaline conditions OH-",0},
+ {"Construct the overall equation","Construct the overall equation ","overall equation construct combine",0},
+ {"Use the half-equations to deduce the overall equation","Use the half-equations to deduce the overall equation ","half equations overall deduce",0},
+ {"Predict whether a reaction would occur between","Predict whether a reaction would occur between ","predict reaction occur displacement",0},
+ {"Explain why ... displaces ... from","Explain why  displaces  from ","displace displacement explain reactive",17},
+ {"Explain why there is no reaction between","Explain why there is no reaction between ","no reaction displacement less reactive",0},
+ {"Write the ionic equation for the displacement reaction","Write the ionic equation for the displacement reaction ","ionic displacement equation",0},
+ {"Describe what you would see when","Describe what you would see when ","observe see describe when",0},
+ {"when zinc is added to copper(II) sulfate solution"," when zinc is added to copper(II) sulfate solution","zinc copper sulfate displacement",0},
+ {"when chlorine is bubbled through potassium bromide solution"," when chlorine is bubbled through potassium bromide solution","chlorine bromide halogen displacement",0},
+ {"when bromine water is added to potassium iodide solution"," when bromine water is added to potassium iodide solution","bromine iodide halogen displacement",0},
+ {"Place the metals in order of reactivity","Place the metals in order of reactivity ","reactivity order metals series",0},
+ {"Explain the order of reactivity using the results","Explain the order of reactivity using the results ","reactivity order results explain",0},
+ {"-> (reaction arrow)"," -> ","arrow yields gives symbol",0},
+ {"e- (electron)","e- ","electron symbol",0},
+ {"(aq)","(aq) ","state aqueous symbol",0},
+ {"(s)","(s) ","state solid symbol",0},
+ {"(l)","(l) ","state liquid symbol",0},
+ {"(g)","(g) ","state gas symbol",0},
+ {"2+ (charge)","2+ ","charge ion positive",0},
+ {"3+ (charge)","3+ ","charge ion positive",0},
+ {"2- (charge)","2- ","charge ion negative",0},
+ {"(a)","(a) ","part a label",0},
+ {"(b)","; (b) ","part b label",0},
+ {"(c)","; (c) ","part c label",0},
+ {"(d)","; (d) ","part d label",0},
+};
+const int phrase_count=sizeof phrases/sizeof *phrases;
+_Static_assert(sizeof phrases/sizeof *phrases<=PHRASE_LIMIT,"Increase phrase result capacity");
+
+static char lower(char c) { return c>='A'&&c<='Z'?c+('a'-'A'):c; }
+static bool letter_or_digit(char c)
+{
+    c=lower(c);return (c>='a'&&c<='z')||(c>='0'&&c<='9');
+}
+static bool has_word(const char *text,const char *word,int length)
+{
+    for(const char *p=text;*p;p++){
+        if(p>text&&letter_or_digit(p[-1]))continue;
+        int n=0;while(n<length&&p[n]&&lower(p[n])==lower(word[n]))n++;
+        if(n==length)return true;
+    }
+    return false;
+}
+static bool matches(const phrase_t *phrase,const char *query,bool labels_only)
+{
+    while(*query){
+        while(*query==' ')query++;
+        const char *word=query;
+        while(*query&&*query!=' ')query++;
+        int length=query-word;if(!length)break;
+        if(!has_word(phrase->label,word,length)&&(labels_only||!has_word(phrase->keywords,word,length)))return false;
+    }
+    return true;
+}
+int phrase_search(const char *query,int *result,int capacity)
+{
+    int count=0;
+    /* Prefer the words the student can actually see in the question. */
+    for(int i=0;i<phrase_count&&count<capacity;i++)if(matches(phrases+i,query,true))result[count++]=i;
+    for(int i=0;i<phrase_count&&count<capacity;i++)
+        if(!matches(phrases+i,query,true)&&matches(phrases+i,query,false))result[count++]=i;
+    return count;
+}

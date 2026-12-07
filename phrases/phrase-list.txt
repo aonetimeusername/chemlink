@@ -1,0 +1,176 @@
+ChemLink 1.0 — 174 готовых формулировок
+
+1. Define the term electrolysis
+2. What is meant by the term electrolyte?
+3. State what is meant by an electrolyte
+4. Explain why solid sodium chloride does not conduct electricity
+5. Explain why the ionic compound must be molten or dissolved
+6. Explain why an inert electrode is used
+7. Name a suitable material for the inert electrodes
+8. Identify the anode and the cathode
+9. Which electrode is the cathode?
+10. Which electrode is the anode?
+11. State the direction of electron flow in the external circuit
+12. Explain how electricity is conducted in the electrolyte
+13. Describe the movement of ions during electrolysis
+14. The electrolysis of
+15. Electrolysis of molten
+16. Electrolysis of aqueous
+17. Electrolysis of concentrated aqueous sodium chloride
+18. Electrolysis of dilute aqueous sodium chloride
+19. Electrolysis of aqueous copper(II) sulfate using graphite electrodes
+20. Electrolysis of aqueous copper(II) sulfate using copper electrodes
+21. Electrolysis of molten lead(II) bromide
+22. Electrolysis of dilute sulfuric acid
+23. Electrolysis of concentrated hydrochloric acid
+24. Electrolysis of molten aluminium oxide
+25. using inert electrodes
+26. using graphite electrodes
+27. using platinum electrodes
+28. using copper electrodes
+29. Name the product at the cathode
+30. Name the product at the anode
+31. Name the products formed at each electrode
+32. Predict the products of the electrolysis of
+33. Identify the product formed at the negative electrode
+34. Identify the product formed at the positive electrode
+35. Explain why hydrogen is produced at the cathode instead of
+36. Explain why oxygen is produced at the anode instead of
+37. Explain why chlorine is produced at the anode
+38. Explain why copper is deposited at the cathode
+39. Name the substance left in solution at the end
+40. Explain why the solution becomes acidic
+41. Explain why the solution becomes alkaline
+42. Explain why the blue colour of the solution fades
+43. Explain why the blue colour of the solution does not change
+44. Suggest why the mass of the anode decreases
+45. Suggest why the mass of the cathode increases
+46. Compare the volumes of gas produced at each electrode
+47. Explain why the volume of oxygen is less than expected
+48. List all the ions present in the solution
+49. Name the ions present in
+50. Write the half-equation for the reaction at the cathode
+51. Write the half-equation for the reaction at the anode
+52. Write half-equations for the reactions at each electrode
+53. Write an ionic half-equation for
+54. Include state symbols
+55. Complete the half-equation
+56. Balance the half-equation
+57. Cu2+ + 2e- -> Cu
+58. 2Cl- -> Cl2 + 2e-
+59. 2H+ + 2e- -> H2
+60. 4OH- -> O2 + 2H2O + 4e-
+61. Al3+ + 3e- -> Al
+62. 2O2- -> O2 + 4e-
+63. Cu -> Cu2+ + 2e-
+64. Pb2+ + 2e- -> Pb
+65. 2Br- -> Br2 + 2e-
+66. Is this reaction oxidation or reduction?
+67. Explain whether the reaction at the cathode is oxidation or reduction
+68. Explain whether the reaction at the anode is oxidation or reduction
+69. Describe what you would observe at the cathode
+70. Describe what you would observe at the anode
+71. State two observations
+72. Describe a test for the gas produced at the anode
+73. Describe a test for the gas produced at the cathode
+74. Describe a test for chlorine
+75. Describe a test for hydrogen
+76. Describe a test for oxygen
+77. Give the result of the test
+78. Describe how to electroplate
+79. Describe how a metal object can be electroplated with
+80. Which electrode should the object to be plated be?
+81. Suggest a suitable electrolyte for electroplating with
+82. Give two reasons why metals are electroplated
+83. Describe how impure copper is purified by electrolysis
+84. Explain what happens to the impurities in the anode
+85. Describe the extraction of aluminium by electrolysis
+86. Explain why aluminium oxide is dissolved in molten cryolite
+87. Explain why the carbon anodes must be replaced regularly
+88. Explain why aluminium is extracted by electrolysis and not by reduction with carbon
+89. Explain why the extraction of aluminium is expensive
+90. Describe the electrolysis of brine
+91. Name the three products of the electrolysis of brine
+92. Give one use of each product
+93. Describe how a hydrogen-oxygen fuel cell produces electricity
+94. Give one advantage and one disadvantage of fuel cells
+95. Calculate the charge passed
+96. Calculate the number of moles of electrons
+97. Calculate the mass of
+98. Calculate the mass of copper deposited at the cathode
+99. Calculate the volume of gas produced at room temperature and pressure
+100. Calculate the time needed to deposit
+101. Calculate the current needed
+102. A current of ... A was passed for ... minutes
+103. A current of ... A was passed for ... hours
+104. A current of ... A was passed for ... seconds
+105. (F = 96500 C/mol)
+106. (1 mol of gas occupies 24 dm3 at RTP)
+107. Give your answer to 3 significant figures
+108. Give your answer to 2 decimal places
+109. (Ar: Cu = 63.5)
+110. (Ar: Al = 27)
+111. (Ar: Ag = 108)
+112. Show your working
+113. Define oxidation in terms of electrons
+114. Define reduction in terms of electrons
+115. Define oxidation in terms of oxygen
+116. Define oxidation in terms of oxidation number
+117. What is meant by a redox reaction?
+118. Explain why this is a redox reaction
+119. Explain, in terms of electrons, why this is a redox reaction
+120. Identify the species that is oxidised
+121. Identify the species that is reduced
+122. Identify the oxidising agent
+123. Identify the reducing agent
+124. Which substance is oxidised and which is reduced?
+125. Explain which element has been oxidised
+126. Explain which element has been reduced
+127. Explain your answer in terms of oxidation numbers
+128. Explain your answer in terms of electron transfer
+129. Write two half-equations for this reaction
+130. Combine the half-equations to give the overall equation
+131. State the change in oxidation number of
+132. Deduce the oxidation number of
+133. State the oxidation number of
+134. Work out the oxidation state of
+135. What is the oxidation number of ... in ...?
+136. Use oxidation numbers to explain
+137. Give the name of the compound using Roman numerals
+138. MnO4-
+139. Cr2O7 2-
+140. SO4 2-
+141. NO3-
+142. Write a balanced equation for
+143. Write a balanced symbol equation for the reaction
+144. Write the ionic equation for the reaction
+145. Identify the spectator ions
+146. Balance the following redox equation
+147. Balance the equation using half-equations
+148. in acidic solution
+149. in alkaline solution
+150. Construct the overall equation
+151. Use the half-equations to deduce the overall equation
+152. Predict whether a reaction would occur between
+153. Explain why ... displaces ... from
+154. Explain why there is no reaction between
+155. Write the ionic equation for the displacement reaction
+156. Describe what you would see when
+157. when zinc is added to copper(II) sulfate solution
+158. when chlorine is bubbled through potassium bromide solution
+159. when bromine water is added to potassium iodide solution
+160. Place the metals in order of reactivity
+161. Explain the order of reactivity using the results
+162. -> (reaction arrow)
+163. e- (electron)
+164. (aq)
+165. (s)
+166. (l)
+167. (g)
+168. 2+ (charge)
+169. 3+ (charge)
+170. 2- (charge)
+171. (a)
+172. (b)
+173. (c)
+174. (d)
