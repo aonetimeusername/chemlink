@@ -1,4 +1,4 @@
-ChemLink 1.0 — 174 готовых формулировок
+ChemLink 1.1 — 174 готовых формулировок
 
 1. Define the term electrolysis
 2. What is meant by the term electrolyte?

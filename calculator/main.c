@@ -667,7 +667,7 @@ int main(void)
         if(open&&!was_open){greeted=false;dirty=true;}
         if(!open&&was_open){connected=false;greeted=false;waiting=false;voice_active=false;voice_id++;if(screen!=TASK_FIELD)strcpy(status,"USB disconnected - chat saved on Mac");dirty=true;}
         was_open=open;
-        if(open){receive();if(!greeted&&loop%100==0)greeted=send_message("hello","ChemLink fx-CG50 v1.0 electrolysis redox");}
+        if(open){receive();if(connected&&!greeted)greeted=send_message("hello","ChemLink fx-CG50 v1.1 electrolysis redox"); /* write only after the Mac said ready */}
         if(dirty)draw();
         if(capture_pending&&open){capture_pending=false;usb_fxlink_screenshot(false);}
         key_event_t event=pollevent();

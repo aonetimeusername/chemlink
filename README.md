@@ -1,4 +1,4 @@
-# ChemLink 1.0
+# ChemLink 1.1
 
 ChemLink is the chemistry sibling of MathLink: it turns a Casio fx-CG50
 graphing calculator into a chat window for **electrolysis and redox**
@@ -30,10 +30,10 @@ AI service under your own account and its terms.
 
 ## Install
 
-1. Unzip `chemlink-1.0.zip`. You get a folder `ChemLink-1.0`.
+1. Unzip `chemlink-1.1.zip`. You get a folder `ChemLink-1.1`.
 2. Open **Terminal** and go into that folder, for example:
    ```sh
-   cd ~/Downloads/ChemLink-1.0
+   cd ~/Downloads/ChemLink-1.1
    ```
 3. Check that everything is in place (this changes nothing):
    ```sh

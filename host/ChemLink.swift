@@ -114,7 +114,7 @@ struct ContentView: View {
             HStack {
                 Image(systemName: "cable.connector").font(.system(size: 30)).foregroundColor(.blue)
                 VStack(alignment: .leading) {
-                    Text("Chem Link 1.0").font(.largeTitle.bold())
+                    Text("Chem Link 1.1").font(.largeTitle.bold())
                     Text("Casio fx-CG50 ↔ Mac ↔ Claude · электролиз и ОВР").foregroundColor(.secondary)
                     if !bridge.modelStatus.isEmpty {
                         Text(bridge.modelStatus).font(.caption).foregroundColor(.secondary)
